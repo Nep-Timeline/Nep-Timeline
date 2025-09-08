@@ -1,4 +1,4 @@
-# Hi there! I'm a Yu(ki)Saki丶Kanade! 👋
+# Hi there! I'm a Neptune Timeline! 👋
 
 [![Timeline's Count](https://count.getloli.com/@nep-timeline?name=nep-timeline&theme=booru-jaypee&padding=7&offset=0&align=top&scale=1&pixelated=1&darkmode=auto)](https://github.com/Nep-Timeline)
 
