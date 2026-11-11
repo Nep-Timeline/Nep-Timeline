@@ -20,7 +20,8 @@
 
 ## Current Mobile Devices
 
-[<img height="26" src="https://shields.io/badge/OPPO Find X9 Ultra-000000.svg?style=flat-square&logo=OPPO"/>](https://www.oppo.com/cn/smartphones/series-find-x/find-x9-ultra/)
+[<img height="26" src="https://shields.io/badge/OPPO Find X9 Ultra-000000.svg?style=flat-square&logo=OPPO"/>](https://www.oppo.com/en/smartphones/series-find-x/find-x9-ultra/)
+[<img height="26" src="https://shields.io/badge/OPPO Watch X3-000000.svg?style=flat-square&logo=OPPO"/>](https://www.oppo.com/en/accessories/watch-x3/)
 
 ## Contact Us
 
