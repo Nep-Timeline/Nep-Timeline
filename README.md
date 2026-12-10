@@ -26,6 +26,7 @@
 ## Contact Us
 
 [<img height="26" src="https://shields.io/badge/Nep_Timeline-000000.svg?style=flat-square&logo=X"/>](https://x.com/Nep_Timeline)
+[<img height="26" src="https://shields.io/badge/Nep_Timeline-000000.svg?style=flat-square&logo=vrchat"/>](https://vrchat.com/home/user/usr_c15bc89d-9241-4172-b592-a5b9acef0ab8)
 [<img height="26" src="https://shields.io/badge/Nep_Timeline-ffffff.svg?style=flat-square&logo=element"/>](https://matrix.org/)
 [<img height="26" src="https://shields.io/badge/Nep_Timeline-ffffff.svg?style=flat-square&logo=discord"/>](https://discord.com/)
 [<img height="26" src="https://shields.io/badge/Nep_Timeline-ffffff.svg?style=flat-square&logo=telegram"/>](https://t.me/nep_timeline)
